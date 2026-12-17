@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="310" viewBox="0 0 1200 310" role="img" aria-labelledby="title desc">
+  <title id="title">Akanksha Saini — data made useful</title>
+  <desc id="desc">Animated midnight-blue banner with data points, a flowing chart and the words Analytics, Engineering, Imagination.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#07172c"/>
+      <stop offset="0.56" stop-color="#112c48"/>
+      <stop offset="1" stop-color="#0b2337"/>
+    </linearGradient>
+    <linearGradient id="line" x1="0" y1="0" x2="1" y2="0">
+      <stop stop-color="#71e5de"/>
+      <stop offset="0.52" stop-color="#a8f0b8"/>
+      <stop offset="1" stop-color="#f5c988"/>
+    </linearGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M40 0H0V40" fill="none" stroke="#7b9eb4" stroke-opacity=".12" stroke-width="1"/>
+    </pattern>
+    <clipPath id="frame"><rect width="1200" height="310" rx="26"/></clipPath>
+    <style>
+      .trace { stroke-dasharray: 520; stroke-dashoffset: 520; animation: draw 3.5s ease forwards; }
+      .dot { animation: pulse 2.4s ease-in-out infinite alternate; transform-origin: center; }
+      .spark { animation: float 5s ease-in-out infinite alternate; }
+      .bar { transform-box: fill-box; transform-origin: center bottom; animation: rise 2s ease-out both; }
+      .bar:nth-of-type(2) { animation-delay: .2s; }
+      .bar:nth-of-type(3) { animation-delay: .4s; }
+      .bar:nth-of-type(4) { animation-delay: .6s; }
+      @keyframes draw { to { stroke-dashoffset: 0; } }
+      @keyframes pulse { to { opacity: .35; transform: scale(1.6); } }
+      @keyframes float { to { transform: translateY(-9px); } }
+      @keyframes rise { from { transform: scaleY(.05); opacity: .25; } to { transform: scaleY(1); opacity: 1; } }
+      @media (prefers-reduced-motion: reduce) { .trace,.dot,.spark,.bar { animation: none; } .trace { stroke-dashoffset: 0; } }
+    </style>
+  </defs>
+  <g clip-path="url(#frame)">
+    <rect width="1200" height="310" fill="url(#bg)"/>
+    <rect width="1200" height="310" fill="url(#grid)"/>
+    <circle cx="1010" cy="142" r="142" fill="#5ae2da" opacity=".035"/>
+    <circle cx="1010" cy="142" r="100" fill="none" stroke="#76dad5" stroke-opacity=".22"/>
+    <circle cx="1010" cy="142" r="61" fill="none" stroke="#76dad5" stroke-opacity=".18"/>
+    <path d="M0 255 C150 220 250 275 380 235 S620 165 750 193 S925 116 1200 50" fill="none" stroke="#69d7da" stroke-opacity=".14" stroke-width="3"/>
+    <path class="trace" d="M680 226 L751 196 L806 210 L855 146 L908 174 L967 92 L1020 125 L1077 65 L1158 83" fill="none" stroke="url(#line)" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+    <g opacity=".58" fill="#62c6d7">
+      <rect class="bar" x="768" y="238" width="12" height="32" rx="3"/>
+      <rect class="bar" x="792" y="225" width="12" height="45" rx="3"/>
+      <rect class="bar" x="816" y="242" width="12" height="28" rx="3"/>
+      <rect class="bar" x="840" y="210" width="12" height="60" rx="3"/>
+    </g>
+    <circle class="dot" cx="855" cy="146" r="6" fill="#a8f0b8"/>
+    <circle class="dot" cx="967" cy="92" r="6" fill="#f5c988" style="animation-delay:.7s"/>
+    <circle class="dot" cx="1077" cy="65" r="6" fill="#71e5de" style="animation-delay:1.4s"/>
+    <g class="spark" fill="#89e9e1" opacity=".75">
+      <circle cx="717" cy="77" r="3"/><circle cx="769" cy="123" r="2"/><circle cx="1110" cy="186" r="2.5"/>
+    </g>
+    <rect x="52" y="43" width="165" height="29" rx="14.5" fill="#63d8d4" fill-opacity=".14" stroke="#75e0d7" stroke-opacity=".28"/>
+    <text x="68" y="62" fill="#9ee8dd" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="700" letter-spacing="2">HELLO, I'M</text>
+    <text x="50" y="151" fill="#f6fafc" font-family="Segoe UI, Arial, sans-serif" font-size="62" font-weight="700">Akanksha Saini</text>
+    <text x="53" y="199" fill="#d4e6ed" font-family="Segoe UI, Arial, sans-serif" font-size="24">I make data easier to trust, explore and act on.</text>
+    <text x="54" y="264" fill="#88dfd3" font-family="Segoe UI, Arial, sans-serif" font-size="15" font-weight="600" letter-spacing="2">ANALYTICS  /  ENGINEERING  /  IMAGINATION</text>
+  </g>
+</svg>

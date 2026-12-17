@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="150" viewBox="0 0 1200 150" role="img" aria-labelledby="title desc">
+  <title id="title">From source data to decisions</title>
+  <desc id="desc">An animated four-step path: source, validate, model, decide.</desc>
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="0">
+      <stop stop-color="#53c7c0"/><stop offset=".5" stop-color="#70bccc"/><stop offset="1" stop-color="#c19bd1"/>
+    </linearGradient>
+    <style>
+      .road { stroke-dasharray: 12 10; animation: move 1.5s linear infinite; }
+      .halo { animation: breathe 2.7s ease-in-out infinite alternate; }
+      @keyframes move { to { stroke-dashoffset: -22; } }
+      @keyframes breathe { to { opacity: .08; } }
+      @media (prefers-reduced-motion: reduce) { .road,.halo { animation: none; } }
+    </style>
+  </defs>
+  <rect x="1" y="1" width="1198" height="148" rx="22" fill="#f6f9fb" stroke="#dce8ed" stroke-width="2"/>
+  <path class="road" d="M204 75H997" fill="none" stroke="url(#g)" stroke-width="4"/>
+  <g font-family="Segoe UI, Arial, sans-serif" text-anchor="middle">
+    <g transform="translate(154 75)">
+      <circle class="halo" r="46" fill="#52c4bc" opacity=".18"/>
+      <circle r="29" fill="#0f5265"/>
+      <text y="6" fill="#fff" font-size="20">01</text>
+      <text y="57" fill="#23465a" font-size="15" font-weight="700">SOURCE</text>
+    </g>
+    <g transform="translate(445 75)">
+      <circle class="halo" r="46" fill="#52c4bc" opacity=".18" style="animation-delay:.35s"/>
+      <circle r="29" fill="#176e75"/>
+      <text y="6" fill="#fff" font-size="20">02</text>
+      <text y="57" fill="#23465a" font-size="15" font-weight="700">VALIDATE</text>
+    </g>
+    <g transform="translate(737 75)">
+      <circle class="halo" r="46" fill="#74b5cf" opacity=".18" style="animation-delay:.7s"/>
+      <circle r="29" fill="#326887"/>
+      <text y="6" fill="#fff" font-size="20">03</text>
+      <text y="57" fill="#23465a" font-size="15" font-weight="700">MODEL</text>
+    </g>
+    <g transform="translate(1045 75)">
+      <circle class="halo" r="46" fill="#bd9fd0" opacity=".18" style="animation-delay:1.05s"/>
+      <circle r="29" fill="#685c91"/>
+      <text y="6" fill="#fff" font-size="20">04</text>
+      <text y="57" fill="#23465a" font-size="15" font-weight="700">DECIDE</text>
+    </g>
+  </g>
+</svg>
